@@ -1,5 +1,5 @@
 {% set name = "dpdata" %}
-{% set version = "1.1.0" %}
+{% set version = "1.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/deepmodeling/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: a76a99c11a2496fab34afa2b3ccbece62ea5fbce71965bdf83e40dd93f200293
+  sha256: 42e65ea199eba48bcdb7183ee647c10428ff759217f68f3f1ba035e21c929c1b
 
 build:
   number: 0
